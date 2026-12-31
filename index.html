@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2b1d1b">
+<title>For My Meghu — A New Year Wrapped in Love</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap');
+:root{--night:#2b1d1b;--night2:#382522;--cream:#f7eee5;--rose:#d99a9b;--pink:#efc9c4;--gold:#d8b77c;--muted:#cbb8ad;--ink:#392724}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:'DM Sans',sans-serif}a{color:inherit}
+nav{height:70px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(216,183,124,.18);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.brand{font-family:'Great Vibes',cursive;font-size:27px;letter-spacing:0;text-transform:none;color:var(--pink)}.nav-right{font-size:10px}
+.hero{min-height:91vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:90px 22px;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#573a36 0%,#382522 38%,#2b1d1b 74%)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(216,183,124,.23);border-radius:50%;width:520px;height:520px;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}.hero:after{width:650px;height:650px;border-color:rgba(216,183,124,.1)}
+.hero-inner{position:relative;z-index:1;max-width:900px}.eyebrow{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 30px}
+.hero h1{font:500 clamp(54px,9vw,112px)/.98 'Playfair Display',serif;letter-spacing:-.045em;margin:0;color:#fff4eb}.hero h1 em{font-family:'Great Vibes',cursive;font-size:1.13em;font-weight:400;color:var(--pink);letter-spacing:0;display:block;margin-top:8px}
+.hero-sub{font:clamp(17px,2vw,21px)/1.8 'Playfair Display',serif;color:#e5d2c8;max-width:570px;margin:32px auto 0}.scroll{margin-top:58px;color:var(--gold);font-size:10px;letter-spacing:.25em;text-transform:uppercase}.scroll b{display:block;font-size:20px;margin-top:9px;font-weight:400}
+.glow{position:absolute;width:8px;height:8px;background:#f4d6a0;border-radius:50%;box-shadow:0 0 24px 7px rgba(244,214,160,.45);opacity:.7;animation:twinkle 4s infinite ease-in-out}.g1{left:18%;top:25%}.g2{right:18%;top:34%;animation-delay:1s}.g3{left:26%;bottom:22%;animation-delay:2s}.g4{right:28%;bottom:19%;animation-delay:1.4s}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.35)}}
+section{padding:105px 8vw}.letter{background:var(--cream);color:var(--ink);position:relative}.letter-inner{max-width:850px;margin:auto}.script{font:42px 'Great Vibes',cursive;color:#a96769}.letter h2,.wishes h2,.poem h2,.magic h2,.job h2{font:500 clamp(36px,5vw,58px)/1.12 'Playfair Display',serif;letter-spacing:-.025em;margin:12px 0 30px}.letter p{font:18px/1.95 'Playfair Display',serif;color:#5a4039;margin:0 0 19px}.signature{font:38px 'Great Vibes',cursive;color:#a96769;text-align:right;margin-top:30px}
+.wishes{background:#ead8ce;color:var(--ink)}.section-head{text-align:center;max-width:700px;margin:0 auto 48px}.section-head .eyebrow{color:#98696a}.section-head p{font:17px/1.8 'Playfair Display',serif;color:#755a50}.wish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1100px;margin:auto}.wish{padding:32px 27px 35px;background:#f8eee6;border:1px solid rgba(126,79,72,.17);border-radius:120px 120px 14px 14px;text-align:center;min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 14px 35px rgba(79,45,39,.06)}.wish .symbol{font-size:30px;color:#b8797b;margin-bottom:20px}.wish h3{font:500 27px 'Playfair Display',serif;margin:0 0 13px}.wish p{font:15px/1.8 'Playfair Display',serif;color:#765c53;margin:0}
+.poem{background:#30211f;text-align:center}.poem .script{font-size:36px}.poem h2{color:#f7e9df}.poem-text{font:clamp(17px,2vw,21px)/2 'Playfair Display',serif;color:#e8d5ca;white-space:pre-line;max-width:730px;margin:38px auto 0}.poem-end{font:32px 'Great Vibes',cursive;color:var(--gold);margin-top:35px}
+.job{background:#f4e6dc;color:var(--ink)}.job-inner{max-width:850px;margin:auto;text-align:center}.job .eyebrow{color:#a46e6e}.job h2{max-width:650px;margin:12px auto 25px}.job p{font:17px/1.9 'Playfair Display',serif;color:#654a43}.promise-pill{display:inline-block;margin-top:20px;padding:12px 19px;border:1px solid #c99a8f;border-radius:30px;color:#98696a;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.magic{background:radial-gradient(ellipse at center,#563a35 0%,#342321 55%,#2b1d1b 100%);text-align:center;overflow:hidden}.magic h2{color:#fff1e7;margin-bottom:12px}.magic-intro{font:16px/1.8 'Playfair Display',serif;color:#d9c4b8;max-width:540px;margin:0 auto 25px}.box-stage{width:180px;height:155px;margin:35px auto 12px;position:relative;cursor:pointer;outline:none;filter:drop-shadow(0 18px 22px rgba(0,0,0,.3));transition:transform .3s}.box-stage:hover{transform:translateY(-5px)}.box-base{position:absolute;bottom:0;left:18px;width:144px;height:94px;background:linear-gradient(120deg,#9d5c62,#713b45);border:2px solid #d5a77c;border-radius:5px 5px 12px 12px}.box-base:before{content:"";position:absolute;left:58px;top:0;width:25px;height:100%;background:#e8c68f}.box-lid{position:absolute;z-index:2;left:10px;top:39px;width:160px;height:30px;background:linear-gradient(#c17a7d,#96535e);border:2px solid #e0b985;border-radius:7px;transform-origin:12px 26px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}.box-bow{position:absolute;z-index:3;top:20px;left:70px;width:40px;height:35px;border:7px solid #e8c68f;border-radius:50% 50% 45% 45%;transform:rotate(12deg)}.box-bow:after{content:"";position:absolute;left:18px;top:1px;width:7px;height:35px;background:#e8c68f;border-radius:5px}.box-stage.open .box-lid{transform:translate(-25px,-58px) rotate(-24deg)}.tap-hint{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.45}}
+.box-content{max-height:0;opacity:0;overflow:hidden;transition:max-height 1.2s ease,opacity .8s ease;max-width:780px;margin:0 auto}.box-content.open{max-height:1800px;opacity:1}.gift-card{margin:34px auto 0;padding:40px 7%;border:1px solid rgba(216,183,124,.4);border-radius:18px;background:rgba(255,247,239,.045);box-shadow:0 20px 70px rgba(0,0,0,.2)}.gift-card .script{font-size:37px}.gift-card h3{font:500 clamp(27px,4vw,39px)/1.2 'Playfair Display',serif;color:#fff0e7;margin:12px 0 22px}.gift-card p{font:16px/1.9 'Playfair Display',serif;color:#e0cdc2}.song{margin:35px auto 0;padding:27px 24px 25px;max-width:490px;border:1px solid rgba(216,183,124,.32);border-radius:14px;background:rgba(0,0,0,.12)}.song h4{font:500 26px 'Playfair Display',serif;color:var(--gold);margin:10px 0}.song p{font-size:14px;margin:0 0 18px}.song iframe{display:block;position:relative;z-index:5;pointer-events:auto;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#160e0d;touch-action:manipulation}.forever{margin-top:38px;padding-top:30px;border-top:1px solid rgba(216,183,124,.25)}.forever .ask{font:500 clamp(26px,4vw,38px)/1.4 'Playfair Display',serif;color:#fff1e8}.forever .ask em{font-family:'Great Vibes',cursive;color:var(--pink);font-size:1.3em}.forever p{font:15px/1.8 'Playfair Display',serif;color:#ddc8bd}.last-line{font:35px 'Great Vibes',cursive;color:var(--gold);margin-top:24px}
+footer{padding:70px 20px 35px;text-align:center;background:#211715;color:#d8c2b6}footer .script{font-size:42px}footer p{font-size:9px;letter-spacing:.22em;text-transform:uppercase;margin-top:25px;color:#a89084}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:720px){nav{padding:0 6vw}.nav-right{font-size:8px}.hero{min-height:84vh}.hero:before{width:340px;height:340px}.hero:after{width:420px;height:420px}.hero-sub{font-size:17px}.wish-grid{grid-template-columns:1fr;max-width:420px}.wish{min-height:230px;border-radius:100px 100px 12px 12px}.letter,.wishes,.poem,.job,.magic{padding:78px 7vw}.letter p{font-size:16px}.poem-text{font-size:17px;line-height:1.9}.gift-card{padding:30px 20px}.box-content.open{max-height:2200px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="brand">for my Meghu ♡</div><div class="nav-right">a little love note · 2027</div></nav>
+<header class="hero">
+<span class="glow g1"></span><span class="glow g2"></span><span class="glow g3"></span><span class="glow g4"></span>
+<div class="hero-inner">
+<p class="eyebrow">A new year · A thousand little wishes</p>
+<h1>Happy New Year,<em>my sweetest Meghana</em></h1>
+<p class="hero-sub">If I could wrap one feeling around you this year, it would be the feeling of being loved, cherished, safe and never alone.</p>
+<div class="scroll">A little note from my heart <b>♡</b></div>
+</div>
+</header>
+<main>
+<section class="letter">
+<div class="letter-inner reveal">
+<div class="script">My dearest Meghu,</div>
+<h2>May this year hold you as gently as I wish I could.</h2>
+<p>When the year changes, everyone makes wishes. Mine is simple, and it has your name written all over it. I wish for your smile to come easily, for your heart to feel lighter, and for life to surprise you with beautiful things when you least expect them.</p>
+<p>I wish I could be beside you for all the ordinary moments too — the sleepy good mornings, the random talks that go on and on, the silly jokes, the quiet evenings, and those little pauses when we don't need to say anything because being together is enough.</p>
+<p>Meghu, you are not just someone I want to celebrate on special days. You are someone I want to make ordinary days special with. I want to keep learning your moods, remembering your little preferences, making you laugh when you are pretending not to smile, and reminding you how precious you are when you forget it yourself.</p>
+<p>I may not always find the perfect words, but please never mistake that for a small heart. There is so much affection in me for you — in the way I think of you, in the hopes I make for you, and in the future I quietly dream about. I want to love you with patience, respect, tenderness and a thousand small acts that say, “I'm here.”</p>
+<p>So here's to another year of choosing kindness, holding on to hope, celebrating every little win, and finding more reasons to smile together. Whatever this year brings, I hope it brings you closer to the happiness you deserve.</p>
+<div class="signature">Always with you in my heart, Hemant ♡</div>
+</div>
+</section>
+<section class="wishes">
+<div class="section-head reveal"><p class="eyebrow">My little wishes for you</p><h2>For every part of your beautiful heart</h2><p>Not just for today, my love. For the quiet Tuesdays, the big milestones, and every day in between.</p></div>
+<div class="wish-grid">
+<article class="wish reveal"><div class="symbol">♡</div><h3>For your smile</h3><p>May laughter find you often. May the smallest things make you happy, and may your eyes sparkle with the kind of joy that stays long after the moment has passed.</p></article>
+<article class="wish reveal"><div class="symbol">✧</div><h3>For your dreams</h3><p>May the right doors open at the right time. May your hard work be seen, your abilities be valued, and may you feel proud of the woman you are becoming.</p></article>
+<article class="wish reveal"><div class="symbol">☾</div><h3>For your heart</h3><p>May you have peaceful nights, gentle mornings, reassuring hugs, and the strength to let go of every worry that was never yours to carry.</p></article>
+</div>
+</section>
+<section class="poem">
+<div class="reveal">
+<div class="script">కొన్ని మాటలు… నీకోసం</div>
+<h2>నువ్వుంటే నా ప్రపంచం అందంగా ఉంటుంది</h2>
+<div class="poem-text">నీ నవ్వు తాకితే నా రోజు వెలుగవుతుంది,
+నీ మాట వినిపిస్తే మనసు హాయిగా మారుతుంది.
+
+అలసిన వేళలో ఓ చిన్న ఓదార్పు నువ్వు,
+అందమైన కలలకు అర్థం చెప్పే ఆశ నువ్వు.
+నా మౌనంలో దాగిన మాటను చదివే నువ్వు,
+నా ప్రతి ప్రార్థనలో తెలియకుండానే నిలిచే నువ్వు.
+
+నీకు ఇష్టమైన పాట మళ్లీ మళ్లీ వినాలని ఉంటుంది,
+నీతో మాట్లాడే సమయం ఇంకొంచెం పెరగాలని ఉంటుంది.
+దూరంగా ఉన్నా నీ జ్ఞాపకం దగ్గరగా ఉంటుంది,
+నీ పేరు తలుచుకుంటే చాలు… చిరునవ్వు వస్తుంది.
+
+ఈ కొత్త ఏడాది నీకు ఎన్నో ఆనందాలు తేవాలి,
+నీ కలల దారిలో విజయాల పూలు పూయాలి.
+నీ కన్నీటి కన్నా నవ్వులే ఎక్కువ కావాలి,
+నీ మనసు కోరుకున్న అందమైన జీవితం నీదవ్వాలి.
+
+ప్రతి ఉదయం నీకు కొత్త ఆశను ఇవ్వాలి,
+ప్రతి రాత్రి ప్రశాంతమైన నిద్రను అందించాలి.
+నా కోరిక ఒక్కటే, నా చిన్ని Meghu—
+నీ జీవితమంతా ప్రేమతో, వెలుగుతో నిండాలి.</div>
+<div class="poem-end">నువ్వంటే… నాకు ఎంతో ఇష్టం ♡</div>
+</div>
+</section>
+<section class="job">
+<div class="job-inner reveal">
+<p class="eyebrow">One thing I want you to remember</p>
+<h2>My Meghu, this waiting season will not last forever.</h2>
+<p>I know the job search has been weighing on you. I wish I could take that uncertainty away and replace it with a call saying, “You got it!” Please don't let this temporary pause make you doubt your talent, your intelligence or your worth. You are capable, you are valuable, and the right opportunity can still be just around the corner.</p>
+<p>I'm putting in my sincere efforts to help you get back into a job before <strong>20 January 2027</strong>. I truly hope I can fulfil this commitment. Until then, please be gentle with yourself, Meghu. You don't have to prove your worth through a job title. I'll keep supporting you, encouraging you and believing in you. One step, one application, one hopeful day at a time. I want to see you happy and confident again — and I'll do my best to help make that happen.</p>
+<div class="promise-pill">I believe in you · Always ♡</div>
+</div>
+</section>
+<section class="magic">
+<div class="reveal">
+<p class="eyebrow">A tiny surprise, saved just for you</p>
+<h2>My little magic box</h2>
+<p class="magic-intro">There's a little something tucked inside. Tap the box, sweetheart. Imagine I'm sitting beside you, holding your hand while it opens.</p>
+<div class="box-stage" id="boxStage" role="button" tabindex="0" aria-label="Open the magic box">
+<div class="box-bow"></div><div class="box-lid"></div><div class="box-base"></div>
+</div>
+<div class="tap-hint" id="tapHint">Tap to open your little surprise ♡</div>
+<div class="box-content" id="boxContent">
+<div class="gift-card">
+<div class="script">Just for you, my love</div>
+<h3>If I could make one wish come true tonight…</h3>
+<p>It would be to steal a little time from the world and spend it with you. No rush, no worries, no distance to think about — just you and me, a warm cup of something we love, our favourite song playing softly, and your head resting peacefully beside me.</p>
+<p>I want to celebrate your wins, hold your hand through the uncertain days, listen to every story you want to tell, and make you feel loved in all those small ways that matter most. I don't need every moment to be grand. If it's with you, even a simple evening can become my favourite memory.</p>
+<p>And when you feel low, come as you are. You don't need to hide your worries or pretend to be okay. I'll listen. I'll remind you to breathe. I'll remind you that tomorrow can be kinder. You deserve a love that feels like comfort, not another thing to worry about.</p>
+<div class="signature">Your Hemant ♡</div>
+<div class="song">
+<p class="eyebrow">A melody with a little piece of my heart</p>
+<h4>Our little song ♡</h4>
+<p>Press play, close your eyes for a moment, and let this song be my hug to you.</p>
+<iframe
+  src="https://www.youtube.com/embed/mQiiw7uRngk?playsinline=1&rel=0"
+  title="A song for Meghana"
+  loading="eager"
+  tabindex="0"
+  allow="autoplay; encrypted-media; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen></iframe>
+</div>
+<div class="forever">
+<p class="eyebrow">One last thing, from my heart</p>
+<div class="ask">Meghana, will you keep letting me <em>love you, choose you and grow with you?</em></div>
+<p>I don't promise a life without difficult days. I promise that I want to meet those days with honesty, patience, care and a heart that keeps choosing us. I want to build something beautiful with you, one real day at a time.</p>
+<div class="last-line">A little more love, every day. Forever hopeful. ♡</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="script">To my Meghana, my Meghu…</div><p>All my love · All my wishes · All my heart — Hemant ♡</p></footer>
+<script>
+const box=document.getElementById('boxStage'),content=document.getElementById('boxContent'),hint=document.getElementById('tapHint');
+function openBox(){if(box.classList.contains('open'))return;box.classList.add('open');content.classList.add('open');hint.textContent='A little love, opened just for you ♡';setTimeout(()=>content.scrollIntoView({behavior:'smooth',block:'nearest'}),350)}
+box.addEventListener('click',openBox);box.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBox()}});
+const reveals=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});reveals.forEach(el=>observer.observe(el))}else reveals.forEach(el=>el.classList.add('visible'));
+</script>
+</body>
+</html>
