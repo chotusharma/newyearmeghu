@@ -24,8 +24,8 @@ section{padding:105px 8vw}.letter{background:var(--cream);color:var(--ink);posit
 .job{background:#f4e6dc;color:var(--ink)}.job-inner{max-width:850px;margin:auto;text-align:center}.job .eyebrow{color:#a46e6e}.job h2{max-width:650px;margin:12px auto 25px}.job p{font:17px/1.9 'Playfair Display',serif;color:#654a43}.promise-pill{display:inline-block;margin-top:20px;padding:12px 19px;border:1px solid #c99a8f;border-radius:30px;color:#98696a;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
 .magic{background:radial-gradient(ellipse at center,#563a35 0%,#342321 55%,#2b1d1b 100%);text-align:center;overflow:hidden}.magic h2{color:#fff1e7;margin-bottom:12px}.magic-intro{font:16px/1.8 'Playfair Display',serif;color:#d9c4b8;max-width:540px;margin:0 auto 25px}.box-stage{width:180px;height:155px;margin:35px auto 12px;position:relative;cursor:pointer;outline:none;filter:drop-shadow(0 18px 22px rgba(0,0,0,.3));transition:transform .3s}.box-stage:hover{transform:translateY(-5px)}.box-base{position:absolute;bottom:0;left:18px;width:144px;height:94px;background:linear-gradient(120deg,#9d5c62,#713b45);border:2px solid #d5a77c;border-radius:5px 5px 12px 12px}.box-base:before{content:"";position:absolute;left:58px;top:0;width:25px;height:100%;background:#e8c68f}.box-lid{position:absolute;z-index:2;left:10px;top:39px;width:160px;height:30px;background:linear-gradient(#c17a7d,#96535e);border:2px solid #e0b985;border-radius:7px;transform-origin:12px 26px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}.box-bow{position:absolute;z-index:3;top:20px;left:70px;width:40px;height:35px;border:7px solid #e8c68f;border-radius:50% 50% 45% 45%;transform:rotate(12deg)}.box-bow:after{content:"";position:absolute;left:18px;top:1px;width:7px;height:35px;background:#e8c68f;border-radius:5px}.box-stage.open .box-lid{transform:translate(-25px,-58px) rotate(-24deg)}.tap-hint{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.45}}
 .box-content{max-height:0;opacity:0;overflow:hidden;transition:max-height 1.2s ease,opacity .8s ease;max-width:780px;margin:0 auto}.box-content.open{max-height:1800px;opacity:1}.gift-card{margin:34px auto 0;padding:40px 7%;border:1px solid rgba(216,183,124,.4);border-radius:18px;background:rgba(255,247,239,.045);box-shadow:0 20px 70px rgba(0,0,0,.2)}.gift-card .script{font-size:37px}.gift-card h3{font:500 clamp(27px,4vw,39px)/1.2 'Playfair Display',serif;color:#fff0e7;margin:12px 0 22px}.gift-card p{font:16px/1.9 'Playfair Display',serif;color:#e0cdc2}.song{margin:35px auto 0;padding:27px 24px 25px;max-width:490px;border:1px solid rgba(216,183,124,.32);border-radius:14px;background:rgba(0,0,0,.12)}.song h4{font:500 26px 'Playfair Display',serif;color:var(--gold);margin:10px 0}.song p{font-size:14px;margin:0 0 18px}.song iframe{display:block;position:relative;z-index:5;pointer-events:auto;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;background:#160e0d;touch-action:manipulation}.forever{margin-top:38px;padding-top:30px;border-top:1px solid rgba(216,183,124,.25)}.forever .ask{font:500 clamp(26px,4vw,38px)/1.4 'Playfair Display',serif;color:#fff1e8}.forever .ask em{font-family:'Great Vibes',cursive;color:var(--pink);font-size:1.3em}.forever p{font:15px/1.8 'Playfair Display',serif;color:#ddc8bd}.last-line{font:35px 'Great Vibes',cursive;color:var(--gold);margin-top:24px}
-footer{padding:70px 20px 35px;text-align:center;background:#211715;color:#d8c2b6}footer .script{font-size:42px}footer p{font-size:9px;letter-spacing:.22em;text-transform:uppercase;margin-top:25px;color:#a89084}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+footer{padding:70px 20px 35px;text-align:center;background:#211715;color:#d8c2b6}footer .script{font-size:42px}.heart-button{margin-top:20px;background:transparent;border:1px solid rgba(216,183,124,.42);color:#efc9c4;padding:12px 20px;border-radius:30px;cursor:pointer;font:12px 'DM Sans',sans-serif;letter-spacing:.04em;transition:background .25s,transform .25s}.heart-button:hover{background:rgba(239,201,196,.09);transform:translateY(-2px)}footer p{font-size:9px;letter-spacing:.22em;text-transform:uppercase;margin-top:25px;color:#a89084}
+.floating-heart{position:fixed;pointer-events:none;z-index:80;color:#efc9c4;text-shadow:0 0 12px rgba(255,140,180,.5);animation:rise 2.8s ease-out forwards;user-select:none}@keyframes rise{to{transform:translateY(-170px) scale(.5) rotate(25deg);opacity:0}}.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
 @media(max-width:720px){nav{padding:0 6vw}.nav-right{font-size:8px}.hero{min-height:84vh}.hero:before{width:340px;height:340px}.hero:after{width:420px;height:420px}.hero-sub{font-size:17px}.wish-grid{grid-template-columns:1fr;max-width:420px}.wish{min-height:230px;border-radius:100px 100px 12px 12px}.letter,.wishes,.poem,.job,.magic{padding:78px 7vw}.letter p{font-size:16px}.poem-text{font-size:17px;line-height:1.9}.gift-card{padding:30px 20px}.box-content.open{max-height:2200px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
@@ -141,11 +141,40 @@ footer{padding:70px 20px 35px;text-align:center;background:#211715;color:#d8c2b6
 </div>
 </section>
 </main>
-<footer><div class="script">To my Meghana, my Meghu…</div><p>All my love · All my wishes · All my heart — Hemant ♡</p></footer>
+<footer><div class="script">To my Meghana, my Meghu…</div>
+<button class="heart-button" id="heartButton" type="button">Send a little love into the universe ♡</button>
+<p>All my love · All my wishes · All my heart — Hemant ♡</p></footer>
 <script>
 const box=document.getElementById('boxStage'),content=document.getElementById('boxContent'),hint=document.getElementById('tapHint');
 function openBox(){if(box.classList.contains('open'))return;box.classList.add('open');content.classList.add('open');hint.textContent='A little love, opened just for you ♡';setTimeout(()=>content.scrollIntoView({behavior:'smooth',block:'nearest'}),350)}
 box.addEventListener('click',openBox);box.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openBox()}});
+
+function burstHearts(x,y){
+  const symbols=['♡','♥','✧'];
+  for(let i=0;i<7;i++){
+    const heart=document.createElement('span');
+    heart.className='floating-heart';
+    heart.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    heart.style.left=(x+(Math.random()-.5)*90)+'px';
+    heart.style.top=(y+(Math.random()-.5)*30)+'px';
+    heart.style.fontSize=(12+Math.random()*18)+'px';
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),2900);
+  }
+}
+const heartButton=document.getElementById('heartButton');
+if(heartButton){
+  heartButton.addEventListener('click',e=>{
+    const r=e.currentTarget.getBoundingClientRect();
+    burstHearts(r.left+r.width/2,r.top);
+    e.currentTarget.textContent='A little love, just for you ♡';
+  });
+}
+document.addEventListener('click',e=>{
+  if(e.target.closest('a,button,iframe,.box-stage')) return;
+  if(Math.random()>.55) burstHearts(e.clientX,e.clientY);
+});
+
 const reveals=document.querySelectorAll('.reveal');
 if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});reveals.forEach(el=>observer.observe(el))}else reveals.forEach(el=>el.classList.add('visible'));
 </script>
